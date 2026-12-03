@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="SpiffsViewDataSet" targetNamespace="http://tempuri.org/SpiffsViewDataSet.xsd" xmlns:mstns="http://tempuri.org/SpiffsViewDataSet.xsd" xmlns="http://tempuri.org/SpiffsViewDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="JAGManagerConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="JAGManagerConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.JAGManager.Properties.Settings.GlobalReference.Default.JAGManagerConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="SpiffsViewTableAdapter" GeneratorDataComponentClassName="SpiffsViewTableAdapter" Name="SpiffsView" UserDataComponentName="SpiffsViewTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="JAGManagerConnectionString (Settings)" DbObjectName="JenkinsCars.dbo.SpiffsView" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT spif_PK, spif_sp_PK, spif_sp_DisplayName, spif_CashAmount, spif_Amount, spif_IsEndOfMonth, spif_SaleDate, spif_PayrollDate, spif_DealNumber, spif_CustomerName, spif_StockNumber, spif_Note, spif_IsApproved, spif_ApprovedBy_us_PK, spif_ApprovedAt, spif_CreatedByName, spif_CreatedAt, spif_ModifiedByName, spif_ModifiedAt, spif_RowVersion, spif_ApprovedBy_us_DisplayName, spif_sp_EmployeeNumber, spif_sp_loc_PK, spif_sp_loc_Description FROM dbo.SpiffsView</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="spif_PK" DataSetColumn="spif_PK" />
+              <Mapping SourceColumn="spif_sp_PK" DataSetColumn="spif_sp_PK" />
+              <Mapping SourceColumn="spif_sp_DisplayName" DataSetColumn="spif_sp_DisplayName" />
+              <Mapping SourceColumn="spif_CashAmount" DataSetColumn="spif_CashAmount" />
+              <Mapping SourceColumn="spif_Amount" DataSetColumn="spif_Amount" />
+              <Mapping SourceColumn="spif_IsEndOfMonth" DataSetColumn="spif_IsEndOfMonth" />
+              <Mapping SourceColumn="spif_SaleDate" DataSetColumn="spif_SaleDate" />
+              <Mapping SourceColumn="spif_PayrollDate" DataSetColumn="spif_PayrollDate" />
+              <Mapping SourceColumn="spif_DealNumber" DataSetColumn="spif_DealNumber" />
+              <Mapping SourceColumn="spif_CustomerName" DataSetColumn="spif_CustomerName" />
+              <Mapping SourceColumn="spif_StockNumber" DataSetColumn="spif_StockNumber" />
+              <Mapping SourceColumn="spif_Note" DataSetColumn="spif_Note" />
+              <Mapping SourceColumn="spif_IsApproved" DataSetColumn="spif_IsApproved" />
+              <Mapping SourceColumn="spif_ApprovedBy_us_PK" DataSetColumn="spif_ApprovedBy_us_PK" />
+              <Mapping SourceColumn="spif_ApprovedAt" DataSetColumn="spif_ApprovedAt" />
+              <Mapping SourceColumn="spif_CreatedByName" DataSetColumn="spif_CreatedByName" />
+              <Mapping SourceColumn="spif_CreatedAt" DataSetColumn="spif_CreatedAt" />
+              <Mapping SourceColumn="spif_ModifiedByName" DataSetColumn="spif_ModifiedByName" />
+              <Mapping SourceColumn="spif_ModifiedAt" DataSetColumn="spif_ModifiedAt" />
+              <Mapping SourceColumn="spif_RowVersion" DataSetColumn="spif_RowVersion" />
+              <Mapping SourceColumn="spif_ApprovedBy_us_DisplayName" DataSetColumn="spif_ApprovedBy_us_DisplayName" />
+              <Mapping SourceColumn="spif_sp_EmployeeNumber" DataSetColumn="spif_sp_EmployeeNumber" />
+              <Mapping SourceColumn="spif_sp_loc_PK" DataSetColumn="spif_sp_loc_PK" />
+              <Mapping SourceColumn="spif_sp_loc_Description" DataSetColumn="spif_sp_loc_Description" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="SpiffsViewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="SpiffsViewDataSet" msprop:Generator_UserDSName="SpiffsViewDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SpiffsView" msprop:Generator_TableClassName="SpiffsViewDataTable" msprop:Generator_TableVarName="tableSpiffsView" msprop:Generator_TablePropName="SpiffsView" msprop:Generator_RowDeletingName="SpiffsViewRowDeleting" msprop:Generator_RowChangingName="SpiffsViewRowChanging" msprop:Generator_RowEvHandlerName="SpiffsViewRowChangeEventHandler" msprop:Generator_RowDeletedName="SpiffsViewRowDeleted" msprop:Generator_UserTableName="SpiffsView" msprop:Generator_RowChangedName="SpiffsViewRowChanged" msprop:Generator_RowEvArgName="SpiffsViewRowChangeEvent" msprop:Generator_RowClassName="SpiffsViewRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="spif_PK" msprop:Generator_ColumnVarNameInTable="columnspif_PK" msprop:Generator_ColumnPropNameInRow="spif_PK" msprop:Generator_ColumnPropNameInTable="spif_PKColumn" msprop:Generator_UserColumnName="spif_PK" type="xs:int" />
+              <xs:element name="spif_sp_PK" msprop:Generator_ColumnVarNameInTable="columnspif_sp_PK" msprop:Generator_ColumnPropNameInRow="spif_sp_PK" msprop:Generator_ColumnPropNameInTable="spif_sp_PKColumn" msprop:Generator_UserColumnName="spif_sp_PK" type="xs:int" />
+              <xs:element name="spif_sp_DisplayName" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnspif_sp_DisplayName" msprop:Generator_ColumnPropNameInRow="spif_sp_DisplayName" msprop:Generator_ColumnPropNameInTable="spif_sp_DisplayNameColumn" msprop:Generator_UserColumnName="spif_sp_DisplayName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="102" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_CashAmount" msprop:Generator_ColumnVarNameInTable="columnspif_CashAmount" msprop:Generator_ColumnPropNameInRow="spif_CashAmount" msprop:Generator_ColumnPropNameInTable="spif_CashAmountColumn" msprop:Generator_UserColumnName="spif_CashAmount" type="xs:decimal" />
+              <xs:element name="spif_Amount" msprop:Generator_ColumnVarNameInTable="columnspif_Amount" msprop:Generator_ColumnPropNameInRow="spif_Amount" msprop:Generator_ColumnPropNameInTable="spif_AmountColumn" msprop:Generator_UserColumnName="spif_Amount" type="xs:decimal" />
+              <xs:element name="spif_IsEndOfMonth" msprop:Generator_ColumnVarNameInTable="columnspif_IsEndOfMonth" msprop:Generator_ColumnPropNameInRow="spif_IsEndOfMonth" msprop:Generator_ColumnPropNameInTable="spif_IsEndOfMonthColumn" msprop:Generator_UserColumnName="spif_IsEndOfMonth" type="xs:boolean" />
+              <xs:element name="spif_SaleDate" msprop:Generator_ColumnVarNameInTable="columnspif_SaleDate" msprop:Generator_ColumnPropNameInRow="spif_SaleDate" msprop:Generator_ColumnPropNameInTable="spif_SaleDateColumn" msprop:Generator_UserColumnName="spif_SaleDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="spif_PayrollDate" msprop:Generator_ColumnVarNameInTable="columnspif_PayrollDate" msprop:Generator_ColumnPropNameInRow="spif_PayrollDate" msprop:Generator_ColumnPropNameInTable="spif_PayrollDateColumn" msprop:Generator_UserColumnName="spif_PayrollDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="spif_DealNumber" msprop:Generator_ColumnVarNameInTable="columnspif_DealNumber" msprop:Generator_ColumnPropNameInRow="spif_DealNumber" msprop:Generator_ColumnPropNameInTable="spif_DealNumberColumn" msprop:Generator_UserColumnName="spif_DealNumber" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_CustomerName" msprop:Generator_ColumnVarNameInTable="columnspif_CustomerName" msprop:Generator_ColumnPropNameInRow="spif_CustomerName" msprop:Generator_ColumnPropNameInTable="spif_CustomerNameColumn" msprop:Generator_UserColumnName="spif_CustomerName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_StockNumber" msprop:Generator_ColumnVarNameInTable="columnspif_StockNumber" msprop:Generator_ColumnPropNameInRow="spif_StockNumber" msprop:Generator_ColumnPropNameInTable="spif_StockNumberColumn" msprop:Generator_UserColumnName="spif_StockNumber" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_Note" msprop:Generator_ColumnVarNameInTable="columnspif_Note" msprop:Generator_ColumnPropNameInRow="spif_Note" msprop:Generator_ColumnPropNameInTable="spif_NoteColumn" msprop:Generator_UserColumnName="spif_Note" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_IsApproved" msprop:Generator_ColumnVarNameInTable="columnspif_IsApproved" msprop:Generator_ColumnPropNameInRow="spif_IsApproved" msprop:Generator_ColumnPropNameInTable="spif_IsApprovedColumn" msprop:Generator_UserColumnName="spif_IsApproved" type="xs:boolean" />
+              <xs:element name="spif_ApprovedBy_us_PK" msprop:Generator_ColumnVarNameInTable="columnspif_ApprovedBy_us_PK" msprop:Generator_ColumnPropNameInRow="spif_ApprovedBy_us_PK" msprop:Generator_ColumnPropNameInTable="spif_ApprovedBy_us_PKColumn" msprop:Generator_UserColumnName="spif_ApprovedBy_us_PK" type="xs:int" minOccurs="0" />
+              <xs:element name="spif_ApprovedAt" msprop:Generator_ColumnVarNameInTable="columnspif_ApprovedAt" msprop:Generator_ColumnPropNameInRow="spif_ApprovedAt" msprop:Generator_ColumnPropNameInTable="spif_ApprovedAtColumn" msprop:Generator_UserColumnName="spif_ApprovedAt" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="spif_CreatedByName" msprop:Generator_ColumnVarNameInTable="columnspif_CreatedByName" msprop:Generator_ColumnPropNameInRow="spif_CreatedByName" msprop:Generator_ColumnPropNameInTable="spif_CreatedByNameColumn" msprop:Generator_UserColumnName="spif_CreatedByName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_CreatedAt" msprop:Generator_ColumnVarNameInTable="columnspif_CreatedAt" msprop:Generator_ColumnPropNameInRow="spif_CreatedAt" msprop:Generator_ColumnPropNameInTable="spif_CreatedAtColumn" msprop:Generator_UserColumnName="spif_CreatedAt" type="xs:dateTime" />
+              <xs:element name="spif_ModifiedByName" msprop:Generator_ColumnVarNameInTable="columnspif_ModifiedByName" msprop:Generator_ColumnPropNameInRow="spif_ModifiedByName" msprop:Generator_ColumnPropNameInTable="spif_ModifiedByNameColumn" msprop:Generator_UserColumnName="spif_ModifiedByName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_ModifiedAt" msprop:Generator_ColumnVarNameInTable="columnspif_ModifiedAt" msprop:Generator_ColumnPropNameInRow="spif_ModifiedAt" msprop:Generator_ColumnPropNameInTable="spif_ModifiedAtColumn" msprop:Generator_UserColumnName="spif_ModifiedAt" type="xs:dateTime" />
+              <xs:element name="spif_RowVersion" msprop:Generator_ColumnVarNameInTable="columnspif_RowVersion" msprop:Generator_ColumnPropNameInRow="spif_RowVersion" msprop:Generator_ColumnPropNameInTable="spif_RowVersionColumn" msprop:Generator_UserColumnName="spif_RowVersion" type="xs:int" />
+              <xs:element name="spif_ApprovedBy_us_DisplayName" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnspif_ApprovedBy_us_DisplayName" msprop:Generator_ColumnPropNameInRow="spif_ApprovedBy_us_DisplayName" msprop:Generator_ColumnPropNameInTable="spif_ApprovedBy_us_DisplayNameColumn" msprop:Generator_UserColumnName="spif_ApprovedBy_us_DisplayName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="102" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_sp_EmployeeNumber" msprop:Generator_ColumnVarNameInTable="columnspif_sp_EmployeeNumber" msprop:Generator_ColumnPropNameInRow="spif_sp_EmployeeNumber" msprop:Generator_ColumnPropNameInTable="spif_sp_EmployeeNumberColumn" msprop:Generator_UserColumnName="spif_sp_EmployeeNumber" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="spif_sp_loc_PK" msprop:Generator_ColumnVarNameInTable="columnspif_sp_loc_PK" msprop:Generator_ColumnPropNameInRow="spif_sp_loc_PK" msprop:Generator_ColumnPropNameInTable="spif_sp_loc_PKColumn" msprop:Generator_UserColumnName="spif_sp_loc_PK" type="xs:int" minOccurs="0" />
+              <xs:element name="spif_sp_loc_Description" msprop:Generator_ColumnVarNameInTable="columnspif_sp_loc_Description" msprop:Generator_ColumnPropNameInRow="spif_sp_loc_Description" msprop:Generator_ColumnPropNameInTable="spif_sp_loc_DescriptionColumn" msprop:Generator_UserColumnName="spif_sp_loc_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:SpiffsView" />
+      <xs:field xpath="mstns:spif_PK" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

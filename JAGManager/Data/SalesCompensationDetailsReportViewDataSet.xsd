@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="SalesCompensationDetailsReportViewDataSet" targetNamespace="http://tempuri.org/SalesCompensationDetailsReportViewDataSet.xsd" xmlns:mstns="http://tempuri.org/SalesCompensationDetailsReportViewDataSet.xsd" xmlns="http://tempuri.org/SalesCompensationDetailsReportViewDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="JAGManagerConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="JAGManagerConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.JAGManager.Properties.Settings.GlobalReference.Default.JAGManagerConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="SalesCompensationDetailsReportViewTableAdapter" GeneratorDataComponentClassName="SalesCompensationDetailsReportViewTableAdapter" Name="SalesCompensationDetailsReportView" UserDataComponentName="SalesCompensationDetailsReportViewTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="JAGManagerConnectionString (Settings)" DbObjectName="JenkinsCars.dbo.SalesCompensationDetailsReportView" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        sc_PK, sc_PayrollDrawBalanceAdjustmentAmount, sc_PayrollHours, sc_PayrollWagePerHour, sc_PayrollHourlyWageTotal, sc_Note, sc_sp_PK, sc_sp_FirstName, 
+                         sc_sp_LastName, sc_sp_DisplayName, sc_sp_EmployeeNumber, sc_sp_EmailAddress, sc_sp_loc_PK, sc_sp_loc_Description, scd_PK, scd_sc_PK, 
+                         scd_DealNumber, scd_CustomerName, scd_Commission_NewVehicleAmount, scd_Commission_UsedVehicleAmount, scd_Commission_OtherAmount, 
+                         scd_Commission_ChristmasClubAmount, scd_SpiffAmount, scd_MonthEndSpiffAmount, scd_ARAmount, scd_Note, sc_DrawBalanceAdjustmentAmount, 
+                         sc_PayrollDate, sc_IsDoNotApplyPayrollDrawBalanceAdjustmentAmount, sc_PayrollSalaryAmount, sc_PayrollTrainingSalaryAmount, 
+                         sc_PayrollBasePayDescription
+FROM            SalesCompensationDetailsReportView</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="sc_PK" DataSetColumn="sc_PK" />
+              <Mapping SourceColumn="sc_PayrollDrawBalanceAdjustmentAmount" DataSetColumn="sc_PayrollDrawBalanceAdjustmentAmount" />
+              <Mapping SourceColumn="sc_PayrollHours" DataSetColumn="sc_PayrollHours" />
+              <Mapping SourceColumn="sc_PayrollWagePerHour" DataSetColumn="sc_PayrollWagePerHour" />
+              <Mapping SourceColumn="sc_PayrollHourlyWageTotal" DataSetColumn="sc_PayrollHourlyWageTotal" />
+              <Mapping SourceColumn="sc_Note" DataSetColumn="sc_Note" />
+              <Mapping SourceColumn="sc_sp_PK" DataSetColumn="sc_sp_PK" />
+              <Mapping SourceColumn="sc_sp_FirstName" DataSetColumn="sc_sp_FirstName" />
+              <Mapping SourceColumn="sc_sp_LastName" DataSetColumn="sc_sp_LastName" />
+              <Mapping SourceColumn="sc_sp_DisplayName" DataSetColumn="sc_sp_DisplayName" />
+              <Mapping SourceColumn="sc_sp_EmployeeNumber" DataSetColumn="sc_sp_EmployeeNumber" />
+              <Mapping SourceColumn="sc_sp_EmailAddress" DataSetColumn="sc_sp_EmailAddress" />
+              <Mapping SourceColumn="sc_sp_loc_PK" DataSetColumn="sc_sp_loc_PK" />
+              <Mapping SourceColumn="sc_sp_loc_Description" DataSetColumn="sc_sp_loc_Description" />
+              <Mapping SourceColumn="scd_PK" DataSetColumn="scd_PK" />
+              <Mapping SourceColumn="scd_sc_PK" DataSetColumn="scd_sc_PK" />
+              <Mapping SourceColumn="scd_DealNumber" DataSetColumn="scd_DealNumber" />
+              <Mapping SourceColumn="scd_CustomerName" DataSetColumn="scd_CustomerName" />
+              <Mapping SourceColumn="scd_Commission_NewVehicleAmount" DataSetColumn="scd_Commission_NewVehicleAmount" />
+              <Mapping SourceColumn="scd_Commission_UsedVehicleAmount" DataSetColumn="scd_Commission_UsedVehicleAmount" />
+              <Mapping SourceColumn="scd_Commission_OtherAmount" DataSetColumn="scd_Commission_OtherAmount" />
+              <Mapping SourceColumn="scd_Commission_ChristmasClubAmount" DataSetColumn="scd_Commission_ChristmasClubAmount" />
+              <Mapping SourceColumn="scd_SpiffAmount" DataSetColumn="scd_SpiffAmount" />
+              <Mapping SourceColumn="scd_ARAmount" DataSetColumn="scd_ARAmount" />
+              <Mapping SourceColumn="scd_Note" DataSetColumn="scd_Note" />
+              <Mapping SourceColumn="scd_MonthEndSpiffAmount" DataSetColumn="scd_MonthEndSpiffAmount" />
+              <Mapping SourceColumn="sc_DrawBalanceAdjustmentAmount" DataSetColumn="sc_DrawBalanceAdjustmentAmount" />
+              <Mapping SourceColumn="sc_PayrollDate" DataSetColumn="sc_PayrollDate" />
+              <Mapping SourceColumn="sc_IsDoNotApplyPayrollDrawBalanceAdjustmentAmount" DataSetColumn="sc_IsDoNotApplyPayrollDrawBalanceAdjustmentAmount" />
+              <Mapping SourceColumn="sc_PayrollSalaryAmount" DataSetColumn="sc_PayrollSalaryAmount" />
+              <Mapping SourceColumn="sc_PayrollTrainingSalaryAmount" DataSetColumn="sc_PayrollTrainingSalaryAmount" />
+              <Mapping SourceColumn="sc_PayrollBasePayDescription" DataSetColumn="sc_PayrollBasePayDescription" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="SalesCompensationDetailsReportViewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="SalesCompensationDetailsReportViewDataSet" msprop:Generator_UserDSName="SalesCompensationDetailsReportViewDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SalesCompensationDetailsReportView" msprop:Generator_TableClassName="SalesCompensationDetailsReportViewDataTable" msprop:Generator_TableVarName="tableSalesCompensationDetailsReportView" msprop:Generator_RowChangedName="SalesCompensationDetailsReportViewRowChanged" msprop:Generator_TablePropName="SalesCompensationDetailsReportView" msprop:Generator_RowDeletingName="SalesCompensationDetailsReportViewRowDeleting" msprop:Generator_RowChangingName="SalesCompensationDetailsReportViewRowChanging" msprop:Generator_RowEvHandlerName="SalesCompensationDetailsReportViewRowChangeEventHandler" msprop:Generator_RowDeletedName="SalesCompensationDetailsReportViewRowDeleted" msprop:Generator_RowClassName="SalesCompensationDetailsReportViewRow" msprop:Generator_UserTableName="SalesCompensationDetailsReportView" msprop:Generator_RowEvArgName="SalesCompensationDetailsReportViewRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="sc_PK" msprop:Generator_ColumnVarNameInTable="columnsc_PK" msprop:Generator_ColumnPropNameInRow="sc_PK" msprop:Generator_ColumnPropNameInTable="sc_PKColumn" msprop:Generator_UserColumnName="sc_PK" type="xs:int" />
+              <xs:element name="sc_PayrollDrawBalanceAdjustmentAmount" msprop:Generator_ColumnVarNameInTable="columnsc_PayrollDrawBalanceAdjustmentAmount" msprop:Generator_ColumnPropNameInRow="sc_PayrollDrawBalanceAdjustmentAmount" msprop:Generator_ColumnPropNameInTable="sc_PayrollDrawBalanceAdjustmentAmountColumn" msprop:Generator_UserColumnName="sc_PayrollDrawBalanceAdjustmentAmount" type="xs:decimal" />
+              <xs:element name="sc_PayrollHours" msprop:Generator_ColumnVarNameInTable="columnsc_PayrollHours" msprop:Generator_ColumnPropNameInRow="sc_PayrollHours" msprop:Generator_ColumnPropNameInTable="sc_PayrollHoursColumn" msprop:Generator_UserColumnName="sc_PayrollHours" type="xs:float" />
+              <xs:element name="sc_PayrollWagePerHour" msprop:Generator_ColumnVarNameInTable="columnsc_PayrollWagePerHour" msprop:Generator_ColumnPropNameInRow="sc_PayrollWagePerHour" msprop:Generator_ColumnPropNameInTable="sc_PayrollWagePerHourColumn" msprop:Generator_UserColumnName="sc_PayrollWagePerHour" type="xs:decimal" />
+              <xs:element name="sc_PayrollHourlyWageTotal" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnsc_PayrollHourlyWageTotal" msprop:Generator_ColumnPropNameInRow="sc_PayrollHourlyWageTotal" msprop:Generator_ColumnPropNameInTable="sc_PayrollHourlyWageTotalColumn" msprop:Generator_UserColumnName="sc_PayrollHourlyWageTotal" type="xs:float" minOccurs="0" />
+              <xs:element name="sc_Note" msprop:Generator_ColumnVarNameInTable="columnsc_Note" msprop:Generator_ColumnPropNameInRow="sc_Note" msprop:Generator_ColumnPropNameInTable="sc_NoteColumn" msprop:Generator_UserColumnName="sc_Note" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="sc_sp_PK" msprop:Generator_ColumnVarNameInTable="columnsc_sp_PK" msprop:Generator_ColumnPropNameInRow="sc_sp_PK" msprop:Generator_ColumnPropNameInTable="sc_sp_PKColumn" msprop:Generator_UserColumnName="sc_sp_PK" type="xs:int" />
+              <xs:element name="sc_sp_FirstName" msprop:Generator_ColumnVarNameInTable="columnsc_sp_FirstName" msprop:Generator_ColumnPropNameInRow="sc_sp_FirstName" msprop:Generator_ColumnPropNameInTable="sc_sp_FirstNameColumn" msprop:Generator_UserColumnName="sc_sp_FirstName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="sc_sp_LastName" msprop:Generator_ColumnVarNameInTable="columnsc_sp_LastName" msprop:Generator_ColumnPropNameInRow="sc_sp_LastName" msprop:Generator_ColumnPropNameInTable="sc_sp_LastNameColumn" msprop:Generator_UserColumnName="sc_sp_LastName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="sc_sp_DisplayName" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnsc_sp_DisplayName" msprop:Generator_ColumnPropNameInRow="sc_sp_DisplayName" msprop:Generator_ColumnPropNameInTable="sc_sp_DisplayNameColumn" msprop:Generator_UserColumnName="sc_sp_DisplayName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="101" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="sc_sp_EmployeeNumber" msprop:Generator_ColumnVarNameInTable="columnsc_sp_EmployeeNumber" msprop:Generator_ColumnPropNameInRow="sc_sp_EmployeeNumber" msprop:Generator_ColumnPropNameInTable="sc_sp_EmployeeNumberColumn" msprop:Generator_UserColumnName="sc_sp_EmployeeNumber" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="sc_sp_EmailAddress" msprop:Generator_ColumnVarNameInTable="columnsc_sp_EmailAddress" msprop:Generator_ColumnPropNameInRow="sc_sp_EmailAddress" msprop:Generator_ColumnPropNameInTable="sc_sp_EmailAddressColumn" msprop:Generator_UserColumnName="sc_sp_EmailAddress" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="sc_sp_loc_PK" msprop:Generator_ColumnVarNameInTable="columnsc_sp_loc_PK" msprop:Generator_ColumnPropNameInRow="sc_sp_loc_PK" msprop:Generator_ColumnPropNameInTable="sc_sp_loc_PKColumn" msprop:Generator_UserColumnName="sc_sp_loc_PK" type="xs:int" minOccurs="0" />
+              <xs:element name="sc_sp_loc_Description" msprop:Generator_ColumnVarNameInTable="columnsc_sp_loc_Description" msprop:Generator_ColumnPropNameInRow="sc_sp_loc_Description" msprop:Generator_ColumnPropNameInTable="sc_sp_loc_DescriptionColumn" msprop:Generator_UserColumnName="sc_sp_loc_Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="scd_PK" msprop:Generator_ColumnVarNameInTable="columnscd_PK" msprop:Generator_ColumnPropNameInRow="scd_PK" msprop:Generator_ColumnPropNameInTable="scd_PKColumn" msprop:Generator_UserColumnName="scd_PK" type="xs:int" minOccurs="0" />
+              <xs:element name="scd_sc_PK" msprop:Generator_ColumnVarNameInTable="columnscd_sc_PK" msprop:Generator_ColumnPropNameInRow="scd_sc_PK" msprop:Generator_ColumnPropNameInTable="scd_sc_PKColumn" msprop:Generator_UserColumnName="scd_sc_PK" type="xs:int" minOccurs="0" />
+              <xs:element name="scd_DealNumber" msprop:Generator_ColumnVarNameInTable="columnscd_DealNumber" msprop:Generator_ColumnPropNameInRow="scd_DealNumber" msprop:Generator_ColumnPropNameInTable="scd_DealNumberColumn" msprop:Generator_UserColumnName="scd_DealNumber" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="scd_CustomerName" msprop:Generator_ColumnVarNameInTable="columnscd_CustomerName" msprop:Generator_ColumnPropNameInRow="scd_CustomerName" msprop:Generator_ColumnPropNameInTable="scd_CustomerNameColumn" msprop:Generator_UserColumnName="scd_CustomerName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="scd_Commission_NewVehicleAmount" msprop:Generator_ColumnVarNameInTable="columnscd_Commission_NewVehicleAmount" msprop:Generator_ColumnPropNameInRow="scd_Commission_NewVehicleAmount" msprop:Generator_ColumnPropNameInTable="scd_Commission_NewVehicleAmountColumn" msprop:Generator_UserColumnName="scd_Commission_NewVehicleAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="scd_Commission_UsedVehicleAmount" msprop:Generator_ColumnVarNameInTable="columnscd_Commission_UsedVehicleAmount" msprop:Generator_ColumnPropNameInRow="scd_Commission_UsedVehicleAmount" msprop:Generator_ColumnPropNameInTable="scd_Commission_UsedVehicleAmountColumn" msprop:Generator_UserColumnName="scd_Commission_UsedVehicleAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="scd_Commission_OtherAmount" msprop:Generator_ColumnVarNameInTable="columnscd_Commission_OtherAmount" msprop:Generator_ColumnPropNameInRow="scd_Commission_OtherAmount" msprop:Generator_ColumnPropNameInTable="scd_Commission_OtherAmountColumn" msprop:Generator_UserColumnName="scd_Commission_OtherAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="scd_Commission_ChristmasClubAmount" msprop:Generator_ColumnVarNameInTable="columnscd_Commission_ChristmasClubAmount" msprop:Generator_ColumnPropNameInRow="scd_Commission_ChristmasClubAmount" msprop:Generator_ColumnPropNameInTable="scd_Commission_ChristmasClubAmountColumn" msprop:Generator_UserColumnName="scd_Commission_ChristmasClubAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="scd_SpiffAmount" msprop:Generator_ColumnVarNameInTable="columnscd_SpiffAmount" msprop:Generator_ColumnPropNameInRow="scd_SpiffAmount" msprop:Generator_ColumnPropNameInTable="scd_SpiffAmountColumn" msprop:Generator_UserColumnName="scd_SpiffAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="scd_ARAmount" msprop:Generator_ColumnVarNameInTable="columnscd_ARAmount" msprop:Generator_ColumnPropNameInRow="scd_ARAmount" msprop:Generator_ColumnPropNameInTable="scd_ARAmountColumn" msprop:Generator_UserColumnName="scd_ARAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="scd_Note" msprop:Generator_ColumnVarNameInTable="columnscd_Note" msprop:Generator_ColumnPropNameInRow="scd_Note" msprop:Generator_ColumnPropNameInTable="scd_NoteColumn" msprop:Generator_UserColumnName="scd_Note" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="scd_MonthEndSpiffAmount" msprop:Generator_ColumnVarNameInTable="columnscd_MonthEndSpiffAmount" msprop:Generator_ColumnPropNameInRow="scd_MonthEndSpiffAmount" msprop:Generator_ColumnPropNameInTable="scd_MonthEndSpiffAmountColumn" msprop:Generator_UserColumnName="scd_MonthEndSpiffAmount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="sc_DrawBalanceAdjustmentAmount" msprop:Generator_ColumnVarNameInTable="columnsc_DrawBalanceAdjustmentAmount" msprop:Generator_ColumnPropNameInRow="sc_DrawBalanceAdjustmentAmount" msprop:Generator_ColumnPropNameInTable="sc_DrawBalanceAdjustmentAmountColumn" msprop:Generator_UserColumnName="sc_DrawBalanceAdjustmentAmount" type="xs:decimal" />
+              <xs:element name="sc_PayrollDate" msprop:Generator_ColumnVarNameInTable="columnsc_PayrollDate" msprop:Generator_ColumnPropNameInRow="sc_PayrollDate" msprop:Generator_ColumnPropNameInTable="sc_PayrollDateColumn" msprop:Generator_UserColumnName="sc_PayrollDate" type="xs:dateTime" />
+              <xs:element name="sc_IsDoNotApplyPayrollDrawBalanceAdjustmentAmount" msprop:Generator_ColumnVarNameInTable="columnsc_IsDoNotApplyPayrollDrawBalanceAdjustmentAmount" msprop:Generator_ColumnPropNameInRow="sc_IsDoNotApplyPayrollDrawBalanceAdjustmentAmount" msprop:Generator_ColumnPropNameInTable="sc_IsDoNotApplyPayrollDrawBalanceAdjustmentAmountColumn" msprop:Generator_UserColumnName="sc_IsDoNotApplyPayrollDrawBalanceAdjustmentAmount" type="xs:boolean" />
+              <xs:element name="sc_PayrollSalaryAmount" msprop:Generator_ColumnVarNameInTable="columnsc_PayrollSalaryAmount" msprop:Generator_ColumnPropNameInRow="sc_PayrollSalaryAmount" msprop:Generator_ColumnPropNameInTable="sc_PayrollSalaryAmountColumn" msprop:Generator_UserColumnName="sc_PayrollSalaryAmount" type="xs:decimal" />
+              <xs:element name="sc_PayrollTrainingSalaryAmount" msprop:Generator_ColumnVarNameInTable="columnsc_PayrollTrainingSalaryAmount" msprop:Generator_ColumnPropNameInRow="sc_PayrollTrainingSalaryAmount" msprop:Generator_ColumnPropNameInTable="sc_PayrollTrainingSalaryAmountColumn" msprop:Generator_UserColumnName="sc_PayrollTrainingSalaryAmount" type="xs:decimal" />
+              <xs:element name="sc_PayrollBasePayDescription" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnsc_PayrollBasePayDescription" msprop:Generator_ColumnPropNameInRow="sc_PayrollBasePayDescription" msprop:Generator_ColumnPropNameInTable="sc_PayrollBasePayDescriptionColumn" msprop:Generator_UserColumnName="sc_PayrollBasePayDescription" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

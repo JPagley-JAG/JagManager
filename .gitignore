@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local application secrets
+AppSecrets.config
+ConnectionStrings.config
+
+# SQL Server database files
+*.mdf
+*.ldf
+
+# Build folders
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+packages/
+
+# Test results
+TestResults/
+
+# Logs
+*.log

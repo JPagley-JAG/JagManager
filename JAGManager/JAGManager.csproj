@@ -1,0 +1,813 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D3B10049-BA55-42A1-9FE1-07679B6D9181}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>JAGManager</RootNamespace>
+    <AssemblyName>JAGManager</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Jenkins_New_Logo.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ChilkatDotNet45">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Common Files\ChilkatEmail\ChilkatDotNet45.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.BonusSkins.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Charts.v15.1.Core, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v15.1.Core, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.PivotGrid.v15.1.Core, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v15.1.Core, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.RichEdit.v15.1.Core, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Sparkline.v15.1.Core, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v15.1.UI, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Xpo.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v15.1.Core, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v15.1.Extensions, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraRichEdit.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v15.1, Version=15.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="MicroFour StrataFrame Base, Culture=neutral, PublicKeyToken=99fe9917f71608a7, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Common Files\MicroFour\StrataFrame\MicroFour StrataFrame Base.dll</HintPath>
+    </Reference>
+    <Reference Include="MicroFour StrataFrame Business, Culture=neutral, PublicKeyToken=99fe9917f71608a7, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Common Files\MicroFour\StrataFrame\MicroFour StrataFrame Business.dll</HintPath>
+    </Reference>
+    <Reference Include="MicroFour StrataFrame Inherited UI, Version=1.7.0.0, Culture=neutral, PublicKeyToken=99fe9917f71608a7, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Common Files\MicroFour\StrataFrame\MicroFour StrataFrame Inherited UI.dll</HintPath>
+    </Reference>
+    <Reference Include="MicroFour StrataFrame Security, Culture=neutral, PublicKeyToken=99fe9917f71608a7, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Common Files\MicroFour\StrataFrame\MicroFour StrataFrame Security.dll</HintPath>
+    </Reference>
+    <Reference Include="MicroFour StrataFrame UI, Culture=neutral, PublicKeyToken=99fe9917f71608a7, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Common Files\MicroFour\StrataFrame\MicroFour StrataFrame UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationClient" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BusinessObjects\BaseBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\BaseBO.Designer.cs">
+      <DependentUpon>BaseBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\DataAuditsBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\DataAuditsBO.Designer.cs">
+      <DependentUpon>DataAuditsBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\DataAuditsViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\DataAuditsViewBO.Designer.cs">
+      <DependentUpon>DataAuditsViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\DatabaseTablesFieldsValuesBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\DatabaseTablesFieldsValuesBO.Designer.cs">
+      <DependentUpon>DatabaseTablesFieldsValuesBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\DataDeletedBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\DataDeletedBO.Designer.cs">
+      <DependentUpon>DataDeletedBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\DataDeletedViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\DataDeletedViewBO.Designer.cs">
+      <DependentUpon>DataDeletedViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\DrawBalanceReportViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\DrawBalanceReportViewBO.Designer.cs">
+      <DependentUpon>DrawBalanceReportViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesBO.Designer.cs">
+      <DependentUpon>InternetSalesBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesDetailsBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesDetailsBO.Designer.cs">
+      <DependentUpon>InternetSalesDetailsBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesDetailsViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesDetailsViewBO.Designer.cs">
+      <DependentUpon>InternetSalesDetailsViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesLockedMonthDatesBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesLockedMonthDatesBO.Designer.cs">
+      <DependentUpon>InternetSalesLockedMonthDatesBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\InternetSalesViewBO.Designer.cs">
+      <DependentUpon>InternetSalesViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\LocationsBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\LocationsBO.Designer.cs">
+      <DependentUpon>LocationsBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\LocationsSalesCompensationEmailRecipientsBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\LocationsSalesCompensationEmailRecipientsBO.Designer.cs">
+      <DependentUpon>LocationsSalesCompensationEmailRecipientsBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\LocationsViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\LocationsViewBO.Designer.cs">
+      <DependentUpon>LocationsViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\LockedPayrollDatesBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\LockedPayrollDatesBO.Designer.cs">
+      <DependentUpon>LockedPayrollDatesBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\LoginCacheBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\LoginCacheBO.Designer.cs">
+      <DependentUpon>LoginCacheBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationBO.Designer.cs">
+      <DependentUpon>SalesCompensationBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationDetailsBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationDetailsBO.Designer.cs">
+      <DependentUpon>SalesCompensationDetailsBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationDetailsReportViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationDetailsReportViewBO.Designer.cs">
+      <DependentUpon>SalesCompensationDetailsReportViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationDetailsViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationDetailsViewBO.Designer.cs">
+      <DependentUpon>SalesCompensationDetailsViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationExportViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationExportViewBO.Designer.cs">
+      <DependentUpon>SalesCompensationExportViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesCompensationViewBO.Designer.cs">
+      <DependentUpon>SalesCompensationViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesPeopleBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesPeopleBO.Designer.cs">
+      <DependentUpon>SalesPeopleBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesPeopleViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesPeopleViewBO.Designer.cs">
+      <DependentUpon>SalesPeopleViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesSourceTypesBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SalesSourceTypesBO.Designer.cs">
+      <DependentUpon>SalesSourceTypesBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SFSUsersViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SFSUsersViewBO.Designer.cs">
+      <DependentUpon>SFSUsersViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SpiffsBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SpiffsBO.Designer.cs">
+      <DependentUpon>SpiffsBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SpiffsViewBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SpiffsViewBO.Designer.cs">
+      <DependentUpon>SpiffsViewBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\SystemSettingsBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\SystemSettingsBO.Designer.cs">
+      <DependentUpon>SystemSettingsBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BusinessObjects\UsersGridLayoutsBO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="BusinessObjects\UsersGridLayoutsBO.Designer.cs">
+      <DependentUpon>UsersGridLayoutsBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\GlobalEnums.cs" />
+    <Compile Include="Classes\GlobalMethods.cs" />
+    <Compile Include="Classes\InternetSalesBusinessRules.cs" />
+    <Compile Include="Classes\SalesCompensationBusinessRules.cs" />
+    <Compile Include="Classes\CalendarMethods.cs" />
+    <Compile Include="Classes\Email.cs" />
+    <Compile Include="Classes\Queries.cs" />
+    <Compile Include="Classes\SalesCompensationCalculator.cs" />
+    <Compile Include="Classes\DevExpressMethods.cs" />
+    <Compile Include="Classes\SalesCompensationItem.cs" />
+    <Compile Include="Classes\SpiffItem.cs" />
+    <Compile Include="Data\SalesCompensationDetailsReportViewDataSet.cs">
+      <DependentUpon>SalesCompensationDetailsReportViewDataSet.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Data\SpiffsViewDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SpiffsViewDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\InternetSalesEntryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\InternetSalesEntryForm.Designer.cs">
+      <DependentUpon>InternetSalesEntryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LocationSelectionDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LocationSelectionDialog.Designer.cs">
+      <DependentUpon>LocationSelectionDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LocationsMaintenanceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LocationsMaintenanceForm.Designer.cs">
+      <DependentUpon>LocationsMaintenanceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\NotesDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\NotesDialog.designer.cs">
+      <DependentUpon>NotesDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationDetailsGridViewDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationDetailsGridViewDialog.Designer.cs">
+      <DependentUpon>SalesCompensationDetailsGridViewDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationDetailViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationDetailViewForm.Designer.cs">
+      <DependentUpon>SalesCompensationDetailViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationExportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationExportForm.Designer.cs">
+      <DependentUpon>SalesCompensationExportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SpiffsApprovalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SpiffsApprovalForm.Designer.cs">
+      <DependentUpon>SpiffsApprovalForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SpiffsEntryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SpiffsEntryForm.Designer.cs">
+      <DependentUpon>SpiffsEntryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SpiffsApprovalHistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SpiffsApprovalHistoryForm.Designer.cs">
+      <DependentUpon>SpiffsApprovalHistoryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\datetime.cs" />
+    <Compile Include="Reports\DrawBalanceReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\DrawBalanceReport.Designer.cs">
+      <DependentUpon>DrawBalanceReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\SalesCompensationDetailsReportMethods.cs" />
+    <Compile Include="Data\SalesCompensationDetailsReportViewDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>SalesCompensationDetailsReportViewDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AboutBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AboutBox.designer.cs">
+      <DependentUpon>AboutBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DataAuditsHistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DataAuditsHistoryForm.designer.cs">
+      <DependentUpon>DataAuditsHistoryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DataDeletedHistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DataDeletedHistoryForm.Designer.cs">
+      <DependentUpon>DataDeletedHistoryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\EmailSettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EmailSettingsDialog.designer.cs">
+      <DependentUpon>EmailSettingsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\InternertSalesLockedMonthDatesMaintenanceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\InternertSalesLockedMonthDatesMaintenanceForm.Designer.cs">
+      <DependentUpon>InternertSalesLockedMonthDatesMaintenanceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesPeopleSearchDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesPeopleSearchDialog.designer.cs">
+      <DependentUpon>SalesPeopleSearchDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\zz_LocationsMaintenanceFormOld.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\zz_LocationsMaintenanceFormOld.Designer.cs">
+      <DependentUpon>zz_LocationsMaintenanceFormOld.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LoginCustom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LoginCustom.designer.cs">
+      <DependentUpon>LoginCustom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MainMDIForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MainMDIForm.Designer.cs">
+      <DependentUpon>MainMDIForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationEntryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationEntryForm.Designer.cs">
+      <DependentUpon>SalesCompensationEntryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationCalculatorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesCompensationCalculatorForm.Designer.cs">
+      <DependentUpon>SalesCompensationCalculatorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesPeopleMaintenanceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesPeopleMaintenanceForm.Designer.cs">
+      <DependentUpon>SalesPeopleMaintenanceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\GlobalVariablesConstants.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports\SalesCompensationDetailsReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\SalesCompensationDetailsReport.Designer.cs">
+      <DependentUpon>SalesCompensationDetailsReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\SpiffsCashReceivedReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\SpiffsCashReceivedReport.Designer.cs">
+      <DependentUpon>SpiffsCashReceivedReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\uctlInternetSalesEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\uctlInternetSalesEdit.Designer.cs">
+      <DependentUpon>uctlInternetSalesEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\uctlInternetSalesGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\uctlInternetSalesGrid.Designer.cs">
+      <DependentUpon>uctlInternetSalesGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\uctlSalesCompensationDetailsViewGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\uctlSalesCompensationDetailsViewGrid.Designer.cs">
+      <DependentUpon>uctlSalesCompensationDetailsViewGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\uctlSalesCompensationEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\uctlSalesCompensationEdit.Designer.cs">
+      <DependentUpon>uctlSalesCompensationEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\uctlSalesCompensationGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\uctlSalesCompensationGrid.Designer.cs">
+      <DependentUpon>uctlSalesCompensationGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\uctlSpiffsEditGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\uctlSpiffsEditGrid.Designer.cs">
+      <DependentUpon>uctlSpiffsEditGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\uctlSpiffsViewGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\uctlSpiffsViewGrid.Designer.cs">
+      <DependentUpon>uctlSpiffsViewGrid.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BusinessObjects\InternetSalesBO.resx">
+      <DependentUpon>InternetSalesBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\InternetSalesDetailsBO.resx">
+      <DependentUpon>InternetSalesDetailsBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\InternetSalesLockedMonthDatesBO.resx">
+      <DependentUpon>InternetSalesLockedMonthDatesBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\LocationsSalesCompensationEmailRecipientsBO.resx">
+      <DependentUpon>LocationsSalesCompensationEmailRecipientsBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\LockedPayrollDatesBO.resx">
+      <DependentUpon>LockedPayrollDatesBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\LoginCacheBO.resx">
+      <DependentUpon>LoginCacheBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\SalesCompensationBO.resx">
+      <DependentUpon>SalesCompensationBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\LocationsBO.resx">
+      <DependentUpon>LocationsBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\SalesCompensationDetailsBO.resx">
+      <DependentUpon>SalesCompensationDetailsBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\SalesPeopleBO.resx">
+      <DependentUpon>SalesPeopleBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\SalesSourceTypesBO.resx">
+      <DependentUpon>SalesSourceTypesBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\SpiffsBO.resx">
+      <DependentUpon>SpiffsBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\SystemSettingsBO.resx">
+      <DependentUpon>SystemSettingsBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BusinessObjects\UsersGridLayoutsBO.resx">
+      <DependentUpon>UsersGridLayoutsBO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AboutBox.resx">
+      <DependentUpon>AboutBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DataAuditsHistoryForm.resx">
+      <DependentUpon>DataAuditsHistoryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DataDeletedHistoryForm.resx">
+      <DependentUpon>DataDeletedHistoryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EmailSettingsDialog.resx">
+      <DependentUpon>EmailSettingsDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\InternetSalesEntryForm.resx">
+      <DependentUpon>InternetSalesEntryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LocationSelectionDialog.resx">
+      <DependentUpon>LocationSelectionDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LocationsMaintenanceForm.resx">
+      <DependentUpon>LocationsMaintenanceForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\InternertSalesLockedMonthDatesMaintenanceForm.resx">
+      <DependentUpon>InternertSalesLockedMonthDatesMaintenanceForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\NotesDialog.resx">
+      <DependentUpon>NotesDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesCompensationDetailsGridViewDialog.resx">
+      <DependentUpon>SalesCompensationDetailsGridViewDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesCompensationDetailViewForm.resx">
+      <DependentUpon>SalesCompensationDetailViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesCompensationExportForm.resx">
+      <DependentUpon>SalesCompensationExportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesPeopleSearchDialog.resx">
+      <DependentUpon>SalesPeopleSearchDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SpiffsApprovalHistoryForm.resx">
+      <DependentUpon>SpiffsApprovalHistoryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\zz_LocationsMaintenanceFormOld.resx">
+      <DependentUpon>zz_LocationsMaintenanceFormOld.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LoginCustom.resx">
+      <DependentUpon>LoginCustom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MainMDIForm.resx">
+      <DependentUpon>MainMDIForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesCompensationEntryForm.resx">
+      <DependentUpon>SalesCompensationEntryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesCompensationCalculatorForm.resx">
+      <DependentUpon>SalesCompensationCalculatorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesPeopleMaintenanceForm.resx">
+      <DependentUpon>SalesPeopleMaintenanceForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SpiffsApprovalForm.resx">
+      <DependentUpon>SpiffsApprovalForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SpiffsEntryForm.resx">
+      <DependentUpon>SpiffsEntryForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\DrawBalanceReport.resx">
+      <DependentUpon>DrawBalanceReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SalesCompensationDetailsReport.resx">
+      <DependentUpon>SalesCompensationDetailsReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SpiffsCashReceivedReport.resx">
+      <DependentUpon>SpiffsCashReceivedReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\uctlInternetSalesEdit.resx">
+      <DependentUpon>uctlInternetSalesEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\uctlInternetSalesGrid.resx">
+      <DependentUpon>uctlInternetSalesGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\uctlSalesCompensationDetailsViewGrid.resx">
+      <DependentUpon>uctlSalesCompensationDetailsViewGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\uctlSalesCompensationEdit.resx">
+      <DependentUpon>uctlSalesCompensationEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\uctlSalesCompensationGrid.resx">
+      <DependentUpon>uctlSalesCompensationGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\uctlSpiffsEditGrid.resx">
+      <DependentUpon>uctlSpiffsEditGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\uctlSpiffsViewGrid.resx">
+      <DependentUpon>uctlSpiffsViewGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="AppSecrets.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ConnectionStrings.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="Data\SalesCompensationDetailsReportViewDataSet.xsc">
+      <DependentUpon>SalesCompensationDetailsReportViewDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Data\SalesCompensationDetailsReportViewDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SalesCompensationDetailsReportViewDataSet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Data\SalesCompensationDetailsReportViewDataSet.xss">
+      <DependentUpon>SalesCompensationDetailsReportViewDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Data\SpiffsViewDataSet.xsc">
+      <DependentUpon>SpiffsViewDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Data\SpiffsViewDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>SpiffsViewDataSet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Data\SpiffsViewDataSet.xss">
+      <DependentUpon>SpiffsViewDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SFUndo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SFNew.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SFEdit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SFSave.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\error.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SFBrowse.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_refresh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_yellow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printpreview.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\money.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_view.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Jenkins New Logo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Jenkins New Logo JPG.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Jenkins_New_Logo_Small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\store.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shield_yellow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\documents_gear.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\element_ok.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\element_view.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\element_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\element_into.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\element_delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Jenkins_New_Logo.ico" />
+    <None Include="Resources\application_go.png" />
+    <None Include="Resources\door_out.png" />
+    <None Include="Resources\document_refresh.png" />
+    <None Include="Resources\document_into.png" />
+    <None Include="Resources\document_information.png" />
+    <None Include="Resources\funnel.png" />
+    <None Include="Resources\delete2.png" />
+    <None Include="Resources\earth.png" />
+    <None Include="Resources\table_row_delete.png" />
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+</Project>
