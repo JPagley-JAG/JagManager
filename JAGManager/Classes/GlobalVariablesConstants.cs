@@ -22,17 +22,25 @@ namespace JAGManager.Classes
 
         public const string GRID_LAYOUT_DEFAULT_DESCRIPTION = "Default";
 
+        public static readonly string AzureClientId = System.Configuration.ConfigurationManager.AppSettings["AzureClientID"].ToString();
+        public static readonly string AzureClientSecret = System.Configuration.ConfigurationManager.AppSettings["AzureClientSecret"].ToString();
+        public static readonly string AzureScope = System.Configuration.ConfigurationManager.AppSettings["AzureScope"].ToString();
+        public static readonly string AzureTokenEndpoint = System.Configuration.ConfigurationManager.AppSettings["AzureTokenEndPoint"].ToString();
+
 
         public static string SMTP_OAuth2AccessToken = "{" +
-                    "\"client_id\":\"xxxxx\"," +
-                    "\"client_secret\":\"[SECRET REMOVED]\"," +
-                    "\"token_endpoint\":\"https://login.microsoftonline.com/0d798595-39f3-4bce-805b-24444834b1df/oauth2/v2.0/token\"," +
-                    "\"scope\":\"https://outlook.office365.com/.default\"" +
-                    "}";
-
-        public const string ClientId = "xxxxx";
-        public const string ClientSecret = "[SECRET REMOVED]";
-        public const string TenantId = "xxxxx";
+            "\"client_id\":\"" + AzureClientId + "\"," +
+            "\"client_secret\":\"" + AzureClientSecret + "\"," +
+            "\"token_endpoint\":\"" + AzureTokenEndpoint + "\"," +
+            "\"scope\":\"" + AzureScope + "\"" +
+            "}";
+       
+         //public static string SMTP_OAuth2AccessToken = "{" +
+         //           "\"client_id\":\"xxxxx\"," +
+         //           "\"client_secret\":\"[SECRET REMOVED]\"," +
+         //           "\"token_endpoint\":\"https://login.microsoftonline.com/0d798595-39f3-4bce-805b-24444834b1df/oauth2/v2.0/token\"," +
+         //           "\"scope\":\"https://outlook.office365.com/.default\"" +
+         //           "}";
 
         public static string SMTPHostAddress_SystemNotifications = System.Configuration.ConfigurationManager.AppSettings["SMTPHostAddress_SystemNotifications"].ToString();
         public static int SMTPHostPortNumber_SystemNotifications = Convert.ToInt32(ConfigurationManager.AppSettings["SMTPHostPortNumber_SystemNotifications"].ToString());

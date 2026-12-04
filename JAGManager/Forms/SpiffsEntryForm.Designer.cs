@@ -33,6 +33,7 @@
             DevExpress.Utils.ToolTipItem toolTipItem1 = new DevExpress.Utils.ToolTipItem();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(SpiffsEntryForm));
             this.PanelControl1 = new DevExpress.XtraEditors.PanelControl();
+            this.labelControl32 = new DevExpress.XtraEditors.LabelControl();
             this.labelControl31 = new DevExpress.XtraEditors.LabelControl();
             this.txt_SalesPersonDepartment = new MicroFour.StrataFrame.UI.Windows.Forms.DevEx.TextEdit();
             this.barManager1 = new DevExpress.XtraBars.BarManager(this.components);
@@ -116,7 +117,6 @@
             this.txt_EmployeeNumber = new DevExpress.XtraEditors.TextEdit();
             this.defaultLookAndFeel1 = new DevExpress.LookAndFeel.DefaultLookAndFeel(this.components);
             this.dxErrorProvider1 = new DevExpress.XtraEditors.DXErrorProvider.DXErrorProvider(this.components);
-            this.labelControl32 = new DevExpress.XtraEditors.LabelControl();
             ((System.ComponentModel.ISupportInitialize)(this.PanelControl1)).BeginInit();
             this.PanelControl1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.txt_SalesPersonDepartment.Properties)).BeginInit();
@@ -202,6 +202,14 @@
             this.PanelControl1.Name = "PanelControl1";
             this.PanelControl1.Size = new System.Drawing.Size(372, 491);
             this.PanelControl1.TabIndex = 0;
+            // 
+            // labelControl32
+            // 
+            this.labelControl32.Location = new System.Drawing.Point(227, 178);
+            this.labelControl32.Name = "labelControl32";
+            this.labelControl32.Size = new System.Drawing.Size(118, 13);
+            this.labelControl32.TabIndex = 193;
+            this.labelControl32.Text = "( = Spiff Check - Taxes )";
             // 
             // labelControl31
             // 
@@ -1217,14 +1225,6 @@
             // dxErrorProvider1
             // 
             this.dxErrorProvider1.ContainerControl = this;
-            // 
-            // labelControl32
-            // 
-            this.labelControl32.Location = new System.Drawing.Point(227, 178);
-            this.labelControl32.Name = "labelControl32";
-            this.labelControl32.Size = new System.Drawing.Size(118, 13);
-            this.labelControl32.TabIndex = 193;
-            this.labelControl32.Text = "( = Spiff Check - Taxes )";
             // 
             // SpiffsEntryForm
             // 
